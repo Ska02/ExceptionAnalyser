@@ -1,0 +1,53 @@
+function main(b) {
+  try {
+    x = 10 / b;
+  } catch (DivisionByZero) {
+    x = 0;
+  }
+  return x;
+}
+
+// test exception
+function safeDiv(a, b) {
+  try {
+    x = a / b;
+    return x;
+  } catch (DivisionByZero) {
+    return 0;
+  }
+}
+
+
+function main2(n) {
+  if (n < 0) {
+    throw NegativeInput;
+  } else { }
+  r = safeDiv(10, 0);
+  return r;
+}
+
+
+// test assertion
+
+function check(n) {
+  assert(n > 0);
+  return n;
+}
+
+function assertion(n) {
+  assert(n > 0);
+  x = 10 / n;
+  return x;
+}
+
+
+// test ok
+function ok(n) {
+  try {
+    assert(n > 0);
+  } catch (AssertionFailure) {
+    n = 1;
+  }
+  return n;
+}
+

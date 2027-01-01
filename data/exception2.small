@@ -1,0 +1,9 @@
+function risky(b) {
+  x = 10 / b;
+  return x;
+}
+
+function main(n) {
+  r = risky(n);
+  return r;
+}

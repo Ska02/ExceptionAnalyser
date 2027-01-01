@@ -1,0 +1,10 @@
+function assertion(n) {
+  assert(n > 0);
+  x = 10 / n;
+  return x;
+}
+
+function main(m) {
+  r = assertion(m);
+  return r;
+}

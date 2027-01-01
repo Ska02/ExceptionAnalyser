@@ -1,0 +1,34 @@
+
+function main(n) {
+  r = KoDiv(10, 0);
+  return r;
+}
+
+function main2(n) {
+  r = safeDiv(10, 5);
+  return r;
+}
+
+
+// test exception
+function KoDiv(a, b) {
+  try {
+    x = a / b;
+    return x;
+  } catch (DivisionByZero) {
+    return 0;
+  }
+}
+
+// test exception
+function safeDiv(a, b) {
+  try {
+    x = a / b;
+    return x;
+  } catch (DivisionByZero) {
+    return 0;
+  }
+}
+
+
+
